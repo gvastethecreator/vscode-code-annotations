@@ -30,7 +30,7 @@ Open a file with comment markers, then expand **Code Annotations** in Explorer o
 
 Workspace scanning starts only when you open the view or run a workspace command. It is bounded, cancellable, and kept in memory. No telemetry, network requests, subprocesses, persistence, webview, or workspace-code execution.
 
-More details: [product contract](docs/PDR.md) · [index design](docs/adr/0001-comment-index.md) · [development](docs/development.md)
+More details: [index design](docs/adr/0001-comment-index.md) · [development](docs/development.md)
 
 ---
 

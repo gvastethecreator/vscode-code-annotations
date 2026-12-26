@@ -24,8 +24,7 @@ VS Code extension `gvastethecreator.code-annotations`. Node 22, pnpm 12, TypeScr
 - Workspace access uses VS Code URI APIs and `workspace.fs`; preserve web, virtual, remote, and Restricted Mode support.
 - Full workspace scanning stays lazy, bounded, cancellable, and incremental.
 - `media/source/code-annotations-imagegen.png` is the accepted raster source. Do not reinterpret it as SVG.
-- Product contract is `docs/PDR.md`; update the portfolio copy in the same change.
-- Local tickets belong under `.scratch/vscode-code-annotations/issues/`, never `docs/`.
+- Update the README when public behavior changes.
 - Do not commit, push, publish, tag, or rewrite history without explicit approval.
 
 ## Layout
@@ -40,4 +39,3 @@ VS Code extension `gvastethecreator.code-annotations`. Node 22, pnpm 12, TypeScr
 - `test-workspace/` — shared user-observable fixture
 - `scripts/` — builds, package inspection, performance, and media tooling
 - `docs/adr/` — durable design decisions
-- `docs/PDR.md` — shipped product contract
