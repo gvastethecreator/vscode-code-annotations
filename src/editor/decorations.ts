@@ -22,9 +22,7 @@ export class AnnotationDecorations implements vscode.Disposable {
         vscode.window.createTextEditorDecorationType({
           color,
           fontWeight: "600",
-          borderColor: color,
-          borderStyle: "solid",
-          borderWidth: "0 0 1px 0",
+          textDecoration: style === "deprecated" ? "line-through" : undefined,
           rangeBehavior: vscode.DecorationRangeBehavior.ClosedClosed,
         }),
       );

@@ -14,7 +14,7 @@
   "private": true,
   "pricing": "Free",
   "galleryBanner": {
-    "color": "#17191f",
+    "color": "#0a0a0a",
     "theme": "dark"
   },
   "repository": {
@@ -87,6 +87,7 @@
     "commands": [
       {
         "command": "codeAnnotations.refreshWorkspace",
+        "icon": "$(refresh)",
         "title": "Refresh Workspace",
         "category": "Code Annotations"
       },
@@ -97,11 +98,13 @@
       },
       {
         "command": "codeAnnotations.filterTokens",
+        "icon": "$(filter)",
         "title": "Filter Tokens...",
         "category": "Code Annotations"
       },
       {
         "command": "codeAnnotations.clearFilter",
+        "icon": "$(clear-all)",
         "title": "Clear Filter",
         "category": "Code Annotations"
       },
@@ -137,6 +140,7 @@
       },
       {
         "command": "codeAnnotations.exportFiltered",
+        "icon": "$(export)",
         "title": "Export Filtered Results",
         "category": "Code Annotations"
       }
@@ -288,7 +292,7 @@
         {
           "command": "codeAnnotations.clearFilter",
           "when": "view == codeAnnotations.workspace && codeAnnotations.hasFilter",
-          "group": "navigation@3"
+          "group": "navigation@4"
         },
         {
           "command": "codeAnnotations.groupBy",
@@ -303,7 +307,7 @@
         {
           "command": "codeAnnotations.exportFiltered",
           "when": "view == codeAnnotations.workspace",
-          "group": "2_view@3"
+          "group": "navigation@3"
         }
       ]
     },
@@ -312,19 +316,19 @@
         "id": "codeAnnotations.infoForeground",
         "description": "Code Annotations informational token foreground.",
         "defaults": {
-          "dark": "#75BEFF",
-          "light": "#005FB8",
-          "highContrast": "#75BEFF",
-          "highContrastLight": "#005FB8"
+          "dark": "#bb8fff",
+          "light": "#4c3172",
+          "highContrast": "#bb8fff",
+          "highContrastLight": "#4c3172"
         }
       },
       {
         "id": "codeAnnotations.mutedForeground",
         "description": "Code Annotations muted token foreground.",
         "defaults": {
-          "dark": "#A7A7A7",
-          "light": "#5C5C5C",
-          "highContrast": "#FFFFFF",
+          "dark": "#c2c1c7",
+          "light": "#3b4c5e",
+          "highContrast": "#ffffff",
           "highContrastLight": "#000000"
         }
       },
@@ -332,40 +336,40 @@
         "id": "codeAnnotations.reviewForeground",
         "description": "Code Annotations review token foreground.",
         "defaults": {
-          "dark": "#C586C0",
-          "light": "#7A3E9D",
-          "highContrast": "#D9A7E8",
-          "highContrastLight": "#5A1A73"
+          "dark": "#f4f4f1",
+          "light": "#5b3a6e",
+          "highContrast": "#f4f4f1",
+          "highContrastLight": "#5b3a6e"
         }
       },
       {
         "id": "codeAnnotations.warningForeground",
         "description": "Code Annotations warning token foreground.",
         "defaults": {
-          "dark": "#CCA700",
-          "light": "#8A5A00",
-          "highContrast": "#FFD700",
-          "highContrastLight": "#6B4500"
+          "dark": "#ffb413",
+          "light": "#815d19",
+          "highContrast": "#ffb413",
+          "highContrastLight": "#815d19"
         }
       },
       {
         "id": "codeAnnotations.errorForeground",
         "description": "Code Annotations error token foreground.",
         "defaults": {
-          "dark": "#F14C4C",
-          "light": "#A31515",
-          "highContrast": "#FF8080",
-          "highContrastLight": "#7A0000"
+          "dark": "#ff344f",
+          "light": "#802828",
+          "highContrast": "#ff344f",
+          "highContrastLight": "#802828"
         }
       },
       {
         "id": "codeAnnotations.deprecatedForeground",
         "description": "Code Annotations deprecated token foreground.",
         "defaults": {
-          "dark": "#D19A66",
-          "light": "#8B4513",
-          "highContrast": "#FFD2A6",
-          "highContrastLight": "#6A2C00"
+          "dark": "#ffb413",
+          "light": "#913f2c",
+          "highContrast": "#ffb413",
+          "highContrastLight": "#913f2c"
         }
       }
     ]

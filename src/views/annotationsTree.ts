@@ -46,8 +46,11 @@ export class AnnotationsTreeProvider implements vscode.TreeDataProvider<TreeNode
   private render(): void {
     this.#changeEmitter.fire(undefined);
     const total = this.filteredAnnotations.length;
-    const pieces = [`${total} annotation${total === 1 ? "" : "s"}`];
-    if (this.#filter) pieces.push(`${this.#filter.size} token${this.#filter.size === 1 ? "" : "s"}`);
+    const pieces = [`Export ${total} annotation${total === 1 ? "" : "s"}`];
+    if (this.#filter) {
+      const tokens = this.getConfiguration().tokens.filter(({ comparison }) => this.#filter?.has(comparison));
+      pieces.push(tokens.length ? tokens.map(({ token }) => token).join(", ") : "No tokens");
+    }
     if (this.#activeFileOnly) pieces.push("active file");
     if (this.index.status.partialReasons.length > 0) pieces.push("partial");
     if (this.#view) this.#view.description = this.index.status.scanned ? pieces.join(" · ") : undefined;

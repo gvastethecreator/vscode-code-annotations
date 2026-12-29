@@ -26,6 +26,8 @@
 
 ## Use
 
+Check the count and active filter in the Explorer view, then use the export button to export the visible set.
+
 Open a file with comment markers, then expand **Code Annotations** in Explorer or run **Code Annotations: Show All**. Select a result to reveal it in the editor.
 
 Workspace scanning starts only when you open the view or run a workspace command. It is bounded, cancellable, and kept in memory. No telemetry, network requests, subprocesses, persistence, webview, or workspace-code execution.

@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Check the count and active filter in the Explorer view, then use the export button to export the visible set.
+- Updated the extension icon to match the Color My Workspaces palette.
+
 ## [0.1.1] - 2026-10-26
 
 - Refreshed README screenshots from the packaged extension running in stable VS Code.

@@ -4,16 +4,19 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 
+const clear = { r: 0, g: 0, b: 0, alpha: 0 };
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const media = path.join(root, "media");
-const iconSource = path.join(media, "source", "code-annotations-imagegen.png");
+const iconSource = path.join(media, "source", "code-annotations-palette.png");
 const expectedIcon = await sharp(iconSource)
   .ensureAlpha()
-  .resize(256, 256, { fit: "contain", background: { r: 0, g: 0, b: 0, alpha: 0 } })
+  .trim({ background: clear, threshold: 4 })
+  .resize(248, 248, { fit: "contain", background: clear })
+  .extend({ top: 4, bottom: 4, left: 4, right: 4, background: clear })
   .png()
   .toBuffer();
 const actualIcon = await readFile(path.join(media, "icon.png"));
-assert.deepEqual(actualIcon, expectedIcon, "media/icon.png is not a direct downsample of the accepted Imagegen source.");
+assert.deepEqual(actualIcon, expectedIcon, "media/icon.png is not a render of the approved raster.");
 
 await verifyAlphaPng(iconSource, undefined, undefined, "Imagegen source");
 await verifyAlphaBounds(iconSource, "Imagegen icon source");
@@ -27,7 +30,7 @@ for (let offset = info.channels - 1; offset < data.length; offset += info.channe
 }
 assert.ok(visiblePixels >= 250, `32px icon silhouette is too sparse: ${visiblePixels} visible pixels.`);
 assert.ok(visiblePixels <= 980, `32px icon exceeds the transparent safety margin: ${visiblePixels} visible pixels.`);
-console.log(`Media checks passed: direct Imagegen icon, ${visiblePixels}/1024 visible pixels at 32px, native-alpha preview.`);
+console.log(`Media checks passed: approved palette icon, ${visiblePixels}/1024 visible pixels at 32px, native-alpha preview.`);
 
 async function verifyAlphaPng(filename, expectedWidth, expectedHeight, label, bounds) {
   const image = sharp(filename);
