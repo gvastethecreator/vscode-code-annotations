@@ -3,4 +3,6 @@ allowBuilds:
   sharp: true
   "@playwright/browser-chromium": true
   "@vscode/vsce-sign": false
-  keytar: false
+overrides:
+  # No stable @vscode/vsce release allows the patched minimatch yet (GHSA-c859-jr93-m5j4).
+  "@vscode/vsce>minimatch": "^11.0.8"

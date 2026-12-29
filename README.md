@@ -5,6 +5,8 @@
 
 **Find, highlight, and navigate comment markers without leaving VS Code.**
 
+[Try the interactive demo](https://code-annotations.gvaste.dev/)
+
 <p align="center">
   <a href="https://github.com/gvastethecreator/vscode-code-annotations/releases"><img alt="Release" src="https://shieldcn.dev/github/gvastethecreator/vscode-code-annotations/release.png?size=xs&color=111111" /></a>
   <a href="https://marketplace.visualstudio.com/items?itemName=gvastethecreator.code-annotations"><img alt="VS Code Marketplace" src="https://shieldcn.dev/badge/vscode-marketplace-abcde3.png?size=xs&logo=ri%3ATbBrandVscode&color=111111" /></a>

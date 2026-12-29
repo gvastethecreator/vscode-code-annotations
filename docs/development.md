@@ -1,6 +1,6 @@
 # Development
 
-Use Node.js 22 and pnpm 12. The lockfile and `packageManager` field are authoritative.
+Use Node.js 26 and pnpm 12. The lockfile and `packageManager` field are authoritative.
 
 ## Structure
 

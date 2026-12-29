@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## [0.2.0] - 2026-12-29
 
 - Check the count and active filter in the Explorer view, then use the export button to export the visible set.
 - Updated the extension icon to match the Color My Workspaces palette.
